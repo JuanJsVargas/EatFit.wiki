@@ -11,3 +11,10 @@ Weekly 2:
 2. This week i will be finishing the components model, and developing the requirements needed for the second sprint
 3. My main problem this days was the malfunctioning of my pc, and the amount of work to do that made me organize my days in a very exact way.
 
+
+Weekly 3:
+
+1. Last week i worked on deciding what functionalities wpuld be developed for the next sprint.
+2. This week ill be working on the planification and starting the develop of this functionalities (rating of restaurant and dishes, and log in).
+3. There was no major problem last week, it only took time to decide what is the next step of the project.
+
