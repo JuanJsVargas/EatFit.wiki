@@ -13,4 +13,9 @@ Posibles slogans:
 
 "La mejor comida del campus, en un clic." 📲🍔
 
+Posible Logo:
+
+![image](https://github.com/user-attachments/assets/e0141355-20ea-4205-aa2d-913a4cda691c)
+
+
 
