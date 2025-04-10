@@ -18,3 +18,10 @@ Weekly 3:
 2. This week ill be working on the planification and starting the develop of this functionalities (rating of restaurant and dishes, and log in).
 3. There was no major problem last week, it only took time to decide what is the next step of the project.
 
+
+Weekly 4:
+
+1. Last week i worked on the UX side of the app and made changes on the deployment and components diagrams
+2. This week ill continue working on the UX, and ill be restructuring the code so it works accordingly with the models.
+3. A possible problem last week was finding time and deciding in the UX.
+
