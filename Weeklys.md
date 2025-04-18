@@ -25,3 +25,11 @@ Weekly 4:
 2. This week ill continue working on the UX, and ill be restructuring the code so it works accordingly with the models.
 3. A possible problem last week was finding time and deciding in the UX.
 
+
+Weekly 5:
+
+1. Last week i worked on the development and implementation of the UX part of the web app, and worked also on the log in functionality on it.
+2. This week ill be working on the rating system of the app, both in the restaurant and dishes part of the application.
+3. My major problem this week was the amount of work that i had to do both with the UX and the rating functionalities.
+
+
