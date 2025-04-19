@@ -12,7 +12,7 @@ Posibles slogans:
 
 Posible Logo:
 
-![image](https://github.com/user-attachments/assets/995cbe7b-952f-45a5-93d4-5b4a055b04da)
+![image](https://github.com/user-attachments/assets/50b3c254-3399-4699-a21c-3a6d94642dfc)
 
 
 
