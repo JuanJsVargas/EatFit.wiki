@@ -45,3 +45,5 @@ Retrospective:
 2. I should look for a way to organize better my time, so other responsibilities dont get affected by the time i spend here.
 3. I need to stop overthinking every step of the project and concentrate more in working and solving the problems as they appear as overthinking is making me lose time.
 
+Video: https://youtu.be/thINsAx0G7Q
+
