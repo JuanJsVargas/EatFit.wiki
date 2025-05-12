@@ -44,3 +44,9 @@ Weekly 7:
 1. Last week i was planning the last sprint of the project.
 2. This week ill be finalizing the diagrams and hopefully be able to start developing the functionalities.
 3. This weeks principal issue was finding time to make a correct planning for the next month.
+
+Weekly 8:
+
+1. Last week i was doing the diagrams needed for the sprint.
+2. This week's idea is starting the development of the requirements for this sprint.
+3. I didnt had a really big problem, the only thing i could mention was making every diagram coherent with the other.
