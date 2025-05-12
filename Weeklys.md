@@ -33,3 +33,14 @@ Weekly 5:
 3. My major problem this week was the amount of work that i had to do both with the UX and the rating functionalities.
 
 
+Weekly 6:
+
+1. Last week was the deliverable of the 3rd sprint and was working on finishing the rating system as well as the UX side of the web app.
+2. This week ill be planning the next sprint's functionalities, which will be and how to implement them, also start the diagrams.
+3. I had no major issues this week.
+
+Weekly 7: 
+
+1. Last week i was planning the last sprint of the project.
+2. This week ill be finalizing the diagrams and hopefully be able to start developing the functionalities.
+3. This weeks principal issue was finding time to make a correct planning for the next month.
