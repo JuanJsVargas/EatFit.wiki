@@ -15,28 +15,49 @@ What should we start doing (process improvements)? R/ I should start making it e
 What should we stop doing (process problems and bottlenecks)? R/ Continuing with the last idea, i should stop making the code as it comes and thinking carefully of where to put everything as it would help me best and evit some time loose.
 
 
-Requirements developed:
+✅ Developed Features
 
-(FR-1) If the user accesses the web app, the system shall show (name, location, image) the restaurants inside and near the Eafit university. Developed
-(FR-2) If the user clicks into a restaurant the system shall provide the user with the ability to show the menu of the restaurants including prices and available dishes. Developed
-(FR-3) If the user clicks into a restaurant the system shall provide the user with the ability to review the restaurant using a 1-5 rating scale. Developed
-(FR-4) If the user clicks into a dish the system shall provide the user with the ability to review the dish using a 1-5 rating scale. Developed
-(FR-5) If the user clicks into a restaurant the system shall provide the user with the ability to comment about a restaurant. Developed
-(FR-6) If the user clicks into a dish derails, the system shall provide the user with the ability to comment about a dish. Developed
-(FR-7) If the user clicks on the navigation bar, the system shall provide the user with the ability to search a restaurant by name. Developed
-(FR-8) The system shall provide the user with the ability to filter restaurant by price or rating. Not developed
-(FR-9) The system shall provide the user with the ability to filter dishes from a menu by price or rating. Not developed
-(FR-10) The system should provide the user with the ability to log in with email and password authentication. Developed
-(FR-11) If the user clicks on the favorites button, the system should provide the user with the ability to add a restaurant to favorites for quick access. Not developed
-(FR-12) If the user clicks on the favorites button, the system should provide the user with the ability to add a dish to favorites for quick access. Developed
-(FR-13) If the user logs in as an owner, the system should provide the owner with the ability to have different permissions than the user. Not developed
-(FR-14) If the owner clicks on edit, the system should provide the owners with the ability to modificate the restaurants menu and information. Not developed
-(FR-15) The system should provide the user with the ability to list the statistics of the best ranked restaurants based on user reviews. Developed
-(FR-16) The system should provide the user with the ability to list statistics of the best options of dishes based on its value for money. Developed
-(FR-17) The system could provide the user with the ability to show a record of what the user buys, helping users decide their meals. Not developed
-(FR-18) The system could provide the user with the ability to make his own meal planner. Not developed
-(FR-19) The system could provide the user with the ability to show statistics of money spent every week, helping users to control their finances. Not developed
-(FR-20) The system could provide the user with the ability to show the amount of time the user may wait for his food, helping users to control their time. Not developed
+* FR-1: When a user accesses the web app, the system displays the name, location, and image of restaurants inside and near EAFIT University.
+
+* FR-2: When clicking on a restaurant, the user can view its menu, including prices and available dishes.
+
+* FR-3: When clicking on a restaurant, the user can review the restaurant using a 1–5 rating scale.
+
+* FR-4: When clicking on a dish, the user can review the dish using a 1–5 rating scale.
+
+* FR-5: The system allows users to comment about a restaurant.
+
+* FR-6: The system allows users to comment about a dish.
+
+* FR-7: Users can search for a restaurant by name using the navigation bar.
+
+* FR-10: The system supports user login with email and password.
+
+* FR-12: Users can add a dish to favorites for quick access.
+
+* FR-15: The system displays statistics of the best-ranked restaurants based on user reviews.
+
+* FR-16: The system displays statistics of the best value-for-money dishes based on normalized rating and price scores.
+
+❌ Not Developed Yet
+
+* FR-8: The system should allow filtering restaurants by price or rating.
+
+* FR-9: The system should allow filtering menu dishes by price or rating.
+
+* FR-11: The system should allow adding restaurants to favorites.
+
+* FR-13: If a user logs in as an owner, the system should grant different permissions.
+
+* FR-14: Owners should be able to edit restaurant information and menus.
+
+* FR-17: The system could allow users to view their purchase history to aid decision-making.
+
+* FR-18: The system could allow users to create personal meal planners.
+
+* FR-19: The system could track weekly spending statistics to help users manage finances.
+
+* FR-20: The system could estimate food wait times, helping users manage their time.
 
 
 Usability analysis
